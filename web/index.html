@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ParcelPilot | Support Ops Agent</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside><div class="brand"><span>◆</span> ParcelPilot</div><p class="eyebrow">INTERNAL · SUPPORT OPS</p>
+    <label for="role">Mocked authenticated role</label><select id="role"><option value="support_agent">Support Agent</option><option value="operations_manager">Operations Manager</option><option value="admin">Admin</option></select>
+    <section class="guardrail"><b>Trust controls</b><p>Authoritative source ranking</p><p>Tool-layer RBAC</p><p>Confirmed actions only</p></section>
+    <button id="risk">Run risk scan</button><div id="riskResults"></div>
+  </aside>
+  <main><header><div><p class="eyebrow">ASSISTED CASE INVESTIGATION</p><h1>Support decision workspace</h1></div><div class="context" id="context">Loading context…</div></header>
+    <section class="empty" id="welcome"><div class="orb">✦</div><h2>How can I help investigate?</h2><p>I retrieve account data and authoritative policy evidence before giving a support recommendation.</p><div class="chips"><button>Check an order and its cancellation terms</button><button>Investigate an SLA-risk ticket</button><button>Prepare an escalation</button></div></section>
+    <section id="thread" aria-live="polite"></section>
+    <form id="composer"><textarea id="message" placeholder="Ask about an account, order, ticket, policy, or operational issue…" rows="2"></textarea><button type="submit">Send <span>↗</span></button></form>
+  </main><script src="/app.js"></script>
+</body></html>
